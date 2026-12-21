@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>LearnMachine</title>
+    <link>https://ramadass-relia.github.io/learnmachine/</link>
+    <description>Working through the canon of investing — the Nomad letters, Buffett &amp; Munger, probability, and AI — as two like-minded investors (Dev &amp; Cole) talk it through. A personal reinforcement track for deep reading.</description>
+    <language>en</language>
+    <managingEditor>ramadass@reliaminds.com (ramadass-relia)</managingEditor>
+    <webMaster>ramadass@reliaminds.com (ramadass-relia)</webMaster>
+    <image>
+      <url>https://ramadass-relia.github.io/learnmachine/cover.jpg</url>
+      <title>LearnMachine</title>
+      <link>https://ramadass-relia.github.io/learnmachine/</link>
+    </image>
+    <itunes:author>ramadass-relia</itunes:author>
+    <itunes:summary>Working through the canon of investing — the Nomad letters, Buffett &amp; Munger, probability, and AI — as two like-minded investors (Dev &amp; Cole) talk it through. A personal reinforcement track for deep reading.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>ramadass-relia</itunes:name>
+      <itunes:email>ramadass@reliaminds.com</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Business">
+      <itunes:category text="Investing"/>
+    </itunes:category>
+    <itunes:type>episodic</itunes:type>
+    <atom:link href="https://ramadass-relia.github.io/learnmachine/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Episode 1 — The Bargain Hunter</title>
+      <link>https://ramadass-relia.github.io/learnmachine/</link>
+      <itunes:subtitle>Episode 1 — The Bargain Hunter</itunes:subtitle>
+      <itunes:summary>Nomad began investing in September 2001; by the end of 2013 a dollar had become $10.21 before performance fees. Dev and Cole start at the beginning — the cigar-butt bargain-hunting letters — and ask not what Sleep and Zak bought, but what they believed that produced the belief.</itunes:summary>
+      <description>Nomad Investment Partnership began investing in September 2001; by the end of 2013 a dollar had become $10.21 before performance fees (~18.4% annualized after fees). Dev and Cole start at the beginning — the cigar-butt bargain-hunting letters of 2001–2004 — and trace the seed of the pivot: the sharing instinct in the International Speedway analysis, the Costco jeans anecdote, and the "terminal portfolio" wish list. Source: Sleep &amp; Zak, Nomad Investment Partnership Letters to Partners 2001–2014.</description>
+      <pubDate>Mon, 21 Dec 2026 17:39:17 +0000</pubDate>
+      <enclosure url="https://ramadass-relia.github.io/learnmachine/episodes/ep01-the-bargain-hunter.mp3" type="audio/mpeg" length="20126636"/>
+      <guid isPermaLink="false">learnmachine-ep01-the-bargain-hunter</guid>
+      <itunes:duration>00:13:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+  </channel>
+</rss>
