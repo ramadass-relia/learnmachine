@@ -29,6 +29,19 @@
     <atom:link href="https://ramadass-relia.github.io/learnmachine/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Episode 6 — The Checklist of Human Misjudgment</title>
+      <link>https://ramadass-relia.github.io/learnmachine/</link>
+      <itunes:subtitle>Episode 6 — The Checklist of Human Misjudgment</itunes:subtitle>
+      <itunes:summary>Munger never took a psychology course, yet he built one of the founding documents of behavioral finance. Carter walks the full 2005 revision from Poor Charlie's Almanack: the intellectual autobiography, all twenty-five tendencies of human misjudgment with Munger's own examples, the lollapalooza capstone, and the complete Questions-and-Answers section.</itunes:summary>
+      <description>The complete "Psychology of Human Misjudgment": Munger's 2005 revision for Poor Charlie's Almanack, a composite of three talks (Caltech 1992, Harvard Faculty Club 1994, Boston Harbor Hotel 1995). All twenty-five tendencies with Munger's own cases: Federal Express incentives, the gallbladder surgeon, Westinghouse, the Munger dog, Belridge Oil, Cialdini's zoo experiment, Milgram, the McDonnell Douglas evacuation test, and the full Q&A including the paradox, Camerer's market experiment, and Captain Cook's sauerkraut. Source: Poor Charlie's Almanack / fs.blog canonical text.</description>
+      <pubDate>Wed, 23 Dec 2026 04:03:46 +0000</pubDate>
+      <enclosure url="https://ramadass-relia.github.io/learnmachine/episodes/ep06-munger-psychology-of-human-misjudgment-monologue.mp3" type="audio/mpeg" length="89117612"/>
+      <guid isPermaLink="false">learnmachine-ep06-munger-human-misjudgment</guid>
+      <itunes:duration>01:01:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Episode 1 — The Bargain Hunter</title>
       <link>https://ramadass-relia.github.io/learnmachine/</link>
       <itunes:subtitle>Episode 1 — The Bargain Hunter</itunes:subtitle>
